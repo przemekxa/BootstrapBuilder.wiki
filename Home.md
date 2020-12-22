@@ -1,1 +1,1 @@
-- [Retrospektywa sprintu #1](Retrospektywa sprintu #1)
+- [[Retrospektywa sprintu #1|Retrospektywa sprintu #1]]
